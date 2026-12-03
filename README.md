@@ -24,6 +24,9 @@ I build games, streaming tools, job-search software, and creative applications. 
 - [Making a chat game work over stream delay](https://github.com/thedevmark/engineering-notes/tree/main/chat-vs-meteors) — The timing decisions behind Chat vs. Meteors.
 - [Why my video uploader uses an iPhone](https://github.com/thedevmark/engineering-notes/tree/main/4k60-native-ingest) — What changed after I checked the posted videos.
 - [Keeping AI resume edits tied to real experience](https://github.com/thedevmark/engineering-notes/tree/main/how-i-built-pathos) — A closer look at the checks inside Pathos.
+- [Running an always-on assistant on one 16 GB GPU](https://github.com/thedevmark/engineering-notes/tree/main/always-on-local-assistant) — A local model that makes room for games and streams.
+- [Keeping stream overlays in sync](https://github.com/thedevmark/engineering-notes/tree/main/scaling-streamer-online) — How Streamer Online shares updates across browser sources.
+- [Giving a Twitch bot useful memory](https://github.com/thedevmark/engineering-notes/tree/main/chat-bot-memory) — What ForgetMeNot keeps and how it picks context.
 
 ## Stack
 
