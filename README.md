@@ -23,8 +23,7 @@ I build games, streaming tools, job-search software, and creative applications. 
 
 **New**
 
-- [Running a ten-agent company on free models and two plans](https://github.com/koellmann/engineering-notes/tree/main/agent-company) · *12 Dec 2026* — A Claude lead plans, free and local models do the work, and one rule picks the model for each job.
-- [Running an always-on assistant on one 16 GB GPU](https://github.com/koellmann/engineering-notes/tree/main/always-on-local-assistant) · *2 Dec 2026* — A local model that makes room for games and streams.
+- [Running an assistant and a ten-agent company from one PC](https://github.com/koellmann/engineering-notes/tree/main/ai-stack) · *12 Dec 2026* — A local model that steps aside for games, a Claude lead with free workers, and one rule that picks the model for each job.
 
 **More notes**
 
